@@ -1,5 +1,25 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+## Database Setup
+
+This app uses Neon (serverless PostgreSQL) with Drizzle ORM.
+
+### 1. Set up Neon Database
+1. Go to [Neon Console](https://console.neon.tech/)
+2. Create a new project
+3. Copy the connection string from the dashboard
+
+### 2. Environment Variables
+Update `.env.local` with your Neon connection string:
+```
+DATABASE_URL="your_neon_connection_string_here"
+```
+
+### 3. Run Migrations
+```bash
+npm run db:migrate
+```
+
 ## Getting Started
 
 First, run the development server:
